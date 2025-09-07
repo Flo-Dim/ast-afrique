@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+
+# Docker
+db_data/
+*.pid
+*.sock
+
+# Environment files
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# Other
+*.DS_Store

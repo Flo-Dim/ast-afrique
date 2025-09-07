@@ -1,0 +1,1 @@
+Replace these placeholder images with your own assets. Add student.jpg and person.jpg
